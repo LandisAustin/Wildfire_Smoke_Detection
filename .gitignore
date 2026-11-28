@@ -16,7 +16,6 @@ negative_labels/
 datasets/
 
 # YOLO training and evaluation outputs
-experiments/
 evaluations/
 runs/
 
