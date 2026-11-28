@@ -16,7 +16,6 @@ negative_labels/
 datasets/
 
 # YOLO training and evaluation outputs
-evaluations/
 runs/
 
 # Model checkpoints
@@ -25,6 +24,3 @@ runs/
 # Temporary files
 .DS_Store
 Thumbs.db
-
-# Generated YOLO training results
-smoke_training/
